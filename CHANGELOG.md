@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [v1.1.0] - 2026-11-29
 
 * **Automatic Bazzite loader detection**: Without an `autoload-linux` config, the loader no longer
   requires the hardcoded `bazzite-bootc-loader-v3.0.1.elf`. It looks in
